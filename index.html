@@ -1,25 +1,47 @@
 
 <!DOCTYPE html>
 
-<script>coded by JDevSTd</script>
+<script>coded by JDev v.3</script>
+
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
  body { margin; text-align:center; }
- .BTN {
+ .btn {
  display:inline-block;
  padding:10px 46px;
- background:#00000;
- color:##BBC4C2;
+ background:#ccc;
+ color:#ffff;
  border:none;
  border-radius:20px;
  font-size:16px;
  cursor:pointer;
  width:fit-content;
   }
-</style> 
+  
+  
+</style>
 
-<h1>button barrage</h1>
 
-<button  class="BTN" onclick="console.log('button log'); alert('current build progress 2% build release 11/12/26 to 12/15/26')"><h2>info</h2></button>
+<h1>HJD PANEL</h1>
+
+
+<button  class="btn" popovertarget="panel buttons" onclick="console.log('panel opened'); alert('panel opened?')"><h2>OPEN/RELOAD PANEL</h2></button>
+
+
+<div id="panel buttons" popover>
+
+
+<button onclick="console.log('blank google window opener used'); window.open('https://www.google.com/?')"> <h4>blank google window opener</h4> <p> does not close current window (may need to grant access settings)</p> </button>
+
+
+<button onclick="console.log('pop up tester used'); alert('')"> <h4>pop up tester</h4> <p>normal blank pop up tester</p> </button>
+
+
+<button onclick="console.log('10 consecutive pop ups used'); alert('1'); alert('2'); alert('3'); alert('4'); alert('5'); alert('6'); alert('7'); alert('8'); alert('9'); alert('10')"> <h4>10 consecutive pop ups</h4> <p> 10 normal back to back pop ups </p> </button>
+
+
+</div>
+
+
