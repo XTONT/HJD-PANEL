@@ -1,13 +1,13 @@
-
 <!DOCTYPE html>
 
-<script>coded by JDev v.3</script>
+<!--coded by JDev-->
+<!--the panel is still very WIP! v.4-->
 
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
- body { margin; text-align:center; }
+ body { margin: 0; text-align:center; }
  .btn {
  display:inline-block;
  padding:10px 46px;
@@ -41,7 +41,11 @@
 
 <button onclick="console.log('10 consecutive pop ups used'); alert('1'); alert('2'); alert('3'); alert('4'); alert('5'); alert('6'); alert('7'); alert('8'); alert('9'); alert('10')"> <h4>10 consecutive pop ups</h4> <p> 10 normal back to back pop ups </p> </button>
 
+<button onclick="console.log('vibrate device for 1s used'); navigator.vibrate(1000)"> <h4>vibrate device for 1s</h4> <p>only works on select devices (android phones)</p> </button>
+
+
+<button onclick="console.log('text to speech used'); speechSynthesis.speak(new SpeechSynthesisUtterance('test'))"><h4>text to speech</h4> <p>text is preset (custom speaking coming soon)</p></button>
+
+
 
 </div>
-
-
