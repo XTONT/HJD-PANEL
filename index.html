@@ -1,7 +1,15 @@
 <!DOCTYPE html>
+<script>
+window.onload = function() {
+    alert('welcome');
+    
+    };
+</script>
+<!--coded by JDEV v.8 ;) (start message)-->
 
-<!--coded by JDev-->
-<!--the panel is still very WIP! v.4-->
+
+
+
 
 
 <meta charset="utf-8">
@@ -18,34 +26,25 @@
  font-size:16px;
  cursor:pointer;
  width:fit-content;
-  }
-  
-  
+ }
+ 
+ 
+ 
+ 
 </style>
 
+<p><h2>greetings</h2></p> <!--greetings tts section-->
+<button onclick="speechSynthesis.speak(new SpeechSynthesisUtterance('HELLO'))"><h2>tts hello</h2></button>
 
-<h1>HJD PANEL</h1>
+<button onclick="speechSynthesis.speak(new SpeechSynthesisUtterance('HI'))"><h2>tts hi</h2></button>
 
+<button onclick="speechSynthesis.speak(new SpeechSynthesisUtterance('HEY'))"><h2>tts hey</h2></button
 
-<button  class="btn" popovertarget="panel buttons" onclick="console.log('panel opened'); alert('panel opened?')"><h2>OPEN/RELOAD PANEL</h2></button>
+<p><h2>questions</h2></p> <!--questions tts section--> 
 
+<button onclick="speechSynthesis.speak(new SpeechSynthesisUtterance('what time is it'))"><h2>tts what time is it</h2></button
 
-<div id="panel buttons" popover>
-
-
-<button onclick="console.log('blank google window opener used'); window.open('https://www.google.com/?')"> <h4>blank google window opener</h4> <p> does not close current window (may need to grant access settings)</p> </button>
-
-
-<button onclick="console.log('pop up tester used'); alert('')"> <h4>pop up tester</h4> <p>normal blank pop up tester</p> </button>
-
-
-<button onclick="console.log('10 consecutive pop ups used'); alert('1'); alert('2'); alert('3'); alert('4'); alert('5'); alert('6'); alert('7'); alert('8'); alert('9'); alert('10')"> <h4>10 consecutive pop ups</h4> <p> 10 normal back to back pop ups </p> </button>
-
-<button onclick="console.log('vibrate device for 1s used'); navigator.vibrate(1000)"> <h4>vibrate device for 1s</h4> <p>only works on select devices (android phones)</p> </button>
-
-
-<button onclick="console.log('text to speech used'); speechSynthesis.speak(new SpeechSynthesisUtterance('test'))"><h4>text to speech</h4> <p>text is preset (custom speaking coming soon)</p></button>
-
+<!--html section (reused assets from v.3 WIP WIP WIP)-->
 
 
 </div>
